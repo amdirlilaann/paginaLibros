@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookTomatoes - Mis Libros Favoritos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header-principal">
+        <div class="header-logo">
+            <h1>🍅 BookTomatoes</h1>
+        </div>
+        <div class="modo-oscuro-container">
+            <span>Modo Oscuro</span>
+            <label class="switch">
+                <input type="checkbox" id="checkboxModo">
+                <span class="slider"></span>
+            </label>
+        </div>
+    </header>
+
+    <div class="layout-contenedor">
+
+        <nav class="sidebar"> //barra lateral de navegación
+            <a href="#" id="tabInventario" class="active">Mis Reseñas</a>
+            <a href="#" id="tabEstadisticas">Estadísticas</a>
+            <a href="#" id="tabConfiguracion">Configuración</a>
+        </nav>
+
+        <main class="contenido-main">
+
+
+            <div id="vistaInventario" class="panel-vista">
+
+                <section class="seccion-formulario">//sección para el formulario de crítica de libros
+                    <h2 id="tituloFormulario">Criticar un Nuevo Libro</h2>
+                    <div class="inputs-grupo">
+                        <input type="text" id="inputTitulo" placeholder="Título del libro">
+                        <input type="text" id="inputAutor" placeholder="Autor del libro">
+                        <input type="text" id="inputDatoCurioso" placeholder="Dato curioso del libro">
+
+
+                        <select id="selectPuntuacion">
+                            <option value="5">⭐⭐⭐⭐⭐ (Excelente / Fresh)</option>
+                            <option value="4">⭐⭐⭐⭐ (Bueno)</option>
+                            <option value="3">⭐⭐⭐ (Regular)</option>
+                            <option value="2">⭐⭐ (Malo)</option>
+                            <option value="1">⭐ (Horrible / Rotten)</option>
+                        </select>
+
+                        <input type="file" id="inputPortada" accept="image/*"> //input para subir la portada del libro
+                    </div>
+
+                    <div class="inputs-grupo" style="margin-top: 12px;">
+                        <textarea id="inputResena"
+                            placeholder="Escribe aquí la sinopsis del libro..."></textarea>
+                        <button id="btnAnadir">Publicar Crítica</button>
+                    </div>
+                </section>
+
+
+                <section class="seccion-galeria">
+                    <h2>Libros Criticados por la Comunidad</h2>
+                    <div id="contenedorGrid" class="grid-libros"></div>
+                    <div class="total-container">
+                        <h3>Total de Libros Reseñados: <span id="totalGlobal">0</span></h3>
+                    </div>
+                </section>
+
+
+            </div>
+
+
+
+            <div id="vistaEstadisticas" class="panel-vista oculto">
+                <section class="seccion-formulario">
+                    <h2>Métricas de Lectura</h2>
+                    <p>Total de estrellas otorgadas, promedio de calificación del semestre y géneros más populares.</p>
+                    <img src="construccion.jpg" alt="en construcción" style="width: 100%; max-width: 400px; margin-top: 20px;">
+                </section>
+            </div>
+
+
+
+            <div id="vistaConfiguracion" class="panel-vista oculto">
+                <section class="seccion-formulario">
+                    <h2>Preferencias de BookTomatoes</h2>
+                    <p>Ajustes de cuenta, idioma de las API de Mozilla y reinicio seguro de la base de datos local.</p>
+                    <img src="Captura desde 2026-06-29 23-50-14.png" alt="en construcción" style="width: 100%; max-width: 400px; margin-top: 20px;">
+                </section>
+            </div>
+
+
+
+        </main>
+
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
